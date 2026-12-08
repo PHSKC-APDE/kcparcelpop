@@ -1,6 +1,6 @@
 Package: kcparcelpop
 Title: Parcel-ish Level Population Estimates For King County
-Version: 0.0.2.0
+Version: 0.0.2.1
 Authors@R: 
     person("Daniel", "Casey", , "dcasey@kingcounty.gov", role = c("aut", "cre"))
 Description: A package providing an interface to sub-block parcel-ish level population estimates for King County.
@@ -23,4 +23,4 @@ Suggests:
     dplyr,
     future.apply,
     tinytest,
-    apde.data
+    apde.connect
